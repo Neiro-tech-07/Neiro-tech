@@ -59,9 +59,10 @@ footer{text-align:center;padding:25px;color:#777;border-top:1px solid #292929}
 
   <div class="product">
     <div class="visual">
-      <div class="earbuds">🎧</div>
-      <small>ULTRAPODS MAX</small>
-    </div>
+  <img id="fotoProducto"
+  src="https://raw.githubusercontent.com/Neiro-tech-07/Neiro-tech/main/Unbranded%20Headphones%20_%20New%20Ultrapods%20Max%20True%20Wireless%20Earbuds%20Bluetooth%205_3%20Transparent%20Case%20-%20Black%20_%20Color_%20Black%20_%20Size_%20Os.jfif"
+  style="width:100%;height:260px;object-fit:contain;border-radius:12px;">
+</div>
 
     <div>
       <div class="tag">AUDIO INALÁMBRICO</div>
@@ -74,7 +75,7 @@ footer{text-align:center;padding:25px;color:#777;border-top:1px solid #292929}
       <div class="price">$10.000</div>
 
       <label for="color">Elegí tu color:</label>
-      <select id="color">
+      <select id="color" onchange="cambiarFoto()">
         <option value="Negro">Negro</option>
         <option value="Blanco">Blanco</option>
       </select>
@@ -98,10 +99,21 @@ footer{text-align:center;padding:25px;color:#777;border-top:1px solid #292929}
 </footer>
 
 <script>
+function cambiarFoto(){
+ const color=document.getElementById("color").value;
+ const foto=document.getElementById("fotoProducto");
+
+ if(color==="Negro"){
+  foto.src="https://raw.githubusercontent.com/Neiro-tech-07/Neiro-tech/main/Unbranded%20Headphones%20_%20New%20Ultrapods%20Max%20True%20Wireless%20Earbuds%20Bluetooth%205_3%20Transparent%20Case%20-%20Black%20_%20Color_%20Black%20_%20Size_%20Os.jfif";
+ }else{
+  foto.src="https://raw.githubusercontent.com/Neiro-tech-07/Neiro-tech/main/%C3%B0___%C3%B0__%C2%B9%C3%B0__%C2%AE%C3%B0__%C2%B0%C3%B0__%C2%B8%C3%A2_%C2%A1%20ULTRA%20Aud%C3%83_fonos%20Ultrapods%20Pantalla%20Led%20Digital%20Wireless%205_3%20Blanco%20_%20Falabella%20Chile.jfif";
+ }
+}
+
 function comprar(){
-  const color=document.getElementById("color").value;
-  const mensaje="Hola! Quiero consultar por los Ultrapods Max color "+color+". ¿Siguen disponibles?";
-  window.open("https://wa.me/5491132016072?text="+encodeURIComponent(mensaje),"_blank");
+ const color=document.getElementById("color").value;
+ const mensaje="Hola! Quiero consultar por los Ultrapods Max color "+color+". ¿Siguen disponibles?";
+ window.open("https://wa.me/5491132016072?text="+encodeURIComponent(mensaje),"_blank");
 }
 </script>
 
