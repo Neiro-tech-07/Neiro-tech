@@ -1,122 +1,253 @@
 
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NEIRO TECH</title>
+
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#090909;color:white;font-family:Arial,sans-serif}
-header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929}
+
+header{
+padding:22px 8%;display:flex;justify-content:space-between;
+align-items:center;border-bottom:1px solid #292929
+}
 .logo{font-size:23px;font-weight:900;letter-spacing:3px}
 .logo span{color:#888}
 nav a{color:#ccc;text-decoration:none;margin-left:18px;font-size:14px}
-.hero{padding:85px 8%;background:linear-gradient(120deg,#171717,#080808)}
+
+.hero{
+padding:85px 8%;
+background:linear-gradient(120deg,#171717,#080808)
+}
 .hero small{letter-spacing:4px;color:#aaa}
 h1{font-size:clamp(42px,8vw,75px);margin:20px 0}
 .hero p{color:#aaa;line-height:1.6;max-width:480px}
-.btn{display:inline-block;background:white;color:black;padding:15px 23px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:15px}
+
+.btn{
+display:inline-block;background:white;color:black;
+padding:15px 23px;border-radius:6px;
+text-decoration:none;font-weight:bold;margin-top:15px
+}
+
 section{padding:55px 8%}
 h2{font-size:30px}
-.product{max-width:850px;background:#151515;border:1px solid #333;border-radius:15px;padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center}
-.visual{height:260px;border-radius:12px;background:radial-gradient(circle,#444,#171717 65%);display:flex;align-items:center;justify-content:center;flex-direction:column}
-.earbuds{font-size:75px}
-.visual small{letter-spacing:4px;color:#ccc;margin-top:15px}
+
+.catalog{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:22px;
+}
+
+.product{
+background:#151515;border:1px solid #333;
+border-radius:15px;padding:20px;
+display:flex;flex-direction:column;
+}
+
+.visual{
+height:240px;border-radius:12px;
+background:radial-gradient(circle,#444,#171717 65%);
+display:flex;align-items:center;justify-content:center;
+flex-direction:column;overflow:hidden
+}
+
+.visual img{
+width:100%;height:100%;object-fit:contain
+}
+
+.product-icon{font-size:90px}
 .tag{color:#aaa;font-size:12px;letter-spacing:3px}
-.product h3{font-size:28px;margin:12px 0}
-.description{color:#aaa;line-height:1.6}
-.price{font-size:32px;font-weight:bold;margin:20px 0}
-select{width:100%;padding:13px;background:#090909;color:white;border:1px solid #444;border-radius:6px;margin:8px 0 15px}
-button{width:100%;padding:15px;background:white;color:black;border:0;border-radius:6px;font-weight:bold;font-size:15px;cursor:pointer}
+.product h3{font-size:25px;margin:12px 0}
+.description{color:#aaa;line-height:1.6;min-height:65px}
+.price{font-size:32px;font-weight:bold;margin:18px 0}
+
+button{
+width:100%;padding:15px;background:white;color:black;
+border:0;border-radius:6px;font-weight:bold;
+font-size:15px;cursor:pointer;margin-top:auto
+}
+button:hover,.btn:hover{background:#ccc}
 .stock{font-size:12px;color:#aaa}
+
 .contact{background:#151515;text-align:center}
 .contact p{color:#aaa}
 footer{text-align:center;padding:25px;color:#777;border-top:1px solid #292929}
-@media(max-width:650px){.product{grid-template-columns:1fr}.hero{padding:65px 7%}section{padding:40px 7%}nav a{margin-left:8px;font-size:12px}}
+
+@media(max-width:650px){
+.hero{padding:65px 7%}
+section{padding:40px 7%}
+nav a{margin-left:8px;font-size:12px}
+}
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">NEIRO <span>TECH</span></div>
-  <nav>
-    <a href="#productos">Productos</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
+<div class="logo">NEIRO <span>TECH</span></div>
+<nav>
+<a href="#productos">Productos</a>
+<a href="#contacto">Contacto</a>
+</nav>
 </header>
 
 <div class="hero">
-  <small>TECNOLOGÍA · ACCESORIOS</small>
-  <h1>TECNOLOGÍA<br>PARA VOS.</h1>
-  <p>Encontrá accesorios tecnológicos con buenos precios y atención personalizada.</p>
-  <a class="btn" href="#productos">VER PRODUCTOS</a>
+<small>TECNOLOGÍA · ACCESORIOS</small>
+<h1>TECNOLOGÍA<br>PARA VOS.</h1>
+<p>Encontrá accesorios tecnológicos con buenos precios y atención personalizada.</p>
+<a class="btn" href="#productos">VER PRODUCTOS</a>
 </div>
 
 <section id="productos">
-  <div class="tag">NUESTRO CATÁLOGO</div>
-  <h2>Productos destacados</h2>
 
-  <div class="product">
-    <div class="visual">
-  <img id="fotoProducto"
-  src="https://raw.githubusercontent.com/Neiro-tech-07/Neiro-tech/main/Unbranded%20Headphones%20_%20New%20Ultrapods%20Max%20True%20Wireless%20Earbuds%20Bluetooth%205_3%20Transparent%20Case%20-%20Black%20_%20Color_%20Black%20_%20Size_%20Os.jfif"
-  style="width:100%;height:260px;object-fit:contain;border-radius:12px;">
+<div class="tag">NUESTRO CATÁLOGO</div>
+<h2>Productos destacados</h2>
+
+<div class="catalog">
+
+<!-- ULTRAPODS -->
+
+<div class="product">
+
+<div class="visual">
+<img id="fotoProducto"
+src="https://raw.githubusercontent.com/Neiro-tech-07/Neiro-tech/main/Unbranded%20Headphones%20_%20New%20Ultrapods%20Max%20True%20Wireless%20Earbuds%20Bluetooth%205_3%20Transparent%20Case%20-%20Black%20_%20Color_%20Black%20_%20Size_%20Os.jfif">
 </div>
 
-    <div>
-      <div class="tag">AUDIO INALÁMBRICO</div>
-      <h3>Ultrapods Max</h3>
-      <p class="description">
-        Auriculares inalámbricos Bluetooth 5.3.
-        Presentación en caja y garantía del proveedor.
-      </p>
+<div class="tag">AUDIO INALÁMBRICO</div>
+<h3>Ultrapods Max</h3>
 
-      <div class="price">$10.000</div>
+<p class="description">
+Auriculares inalámbricos Bluetooth 5.3.
+Presentación en caja.
+</p>
 
-      <label for="color">Elegí tu color:</label>
-      <select id="color" onchange="cambiarFoto()">
-        <option value="Negro">Negro</option>
-        <option value="Blanco">Blanco</option>
-      </select>
+<div class="price">$10.000</div>
 
-      <button onclick="comprar()">CONSULTAR POR WHATSAPP</button>
-      <p class="stock">Stock inicial: 1 negro y 1 blanco.</p>
-    </div>
-  </div>
+<label for="color">Elegí tu color:</label>
+<select id="color" onchange="cambiarFoto()"
+style="width:100%;padding:13px;background:#090909;color:white;border:1px solid #444;border-radius:6px;margin:8px 0 15px">
+<option value="Negro">Negro</option>
+<option value="Blanco">Blanco</option>
+</select>
+
+<button onclick="comprarUltrapods()">
+CONSULTAR POR WHATSAPP
+</button>
+
+<p class="stock">Stock: 1 negro y 1 blanco.</p>
+</div>
+
+<!-- E99 PRO MAX -->
+
+<div class="product">
+
+<div class="visual">
+<div class="product-icon">🚁</div>
+<small>E99 PRO MAX</small>
+</div>
+
+<div class="tag">DRONES</div>
+<h3>Drone E99 Pro Max</h3>
+
+<p class="description">
+Dron plegable de diseño compacto con control remoto y cámara anunciada como 4K.
+</p>
+
+<div class="price">$59.900</div>
+
+<button onclick="comprarProducto('Drone E99 Pro Max')">
+CONSULTAR POR WHATSAPP
+</button>
+
+<p class="stock">Última unidad disponible.</p>
+</div>
+
+<!-- S11 MINI NEO -->
+
+<div class="product">
+
+<div class="visual">
+<div class="product-icon">🛸</div>
+<small>S11 MINI NEO</small>
+</div>
+
+<div class="tag">DRONES</div>
+<h3>Drone S11 Mini Neo</h3>
+
+<p class="description">
+Mini dron blanco de diseño compacto con control remoto y cámaras anunciadas.
+</p>
+
+<div class="price">$54.900</div>
+
+<button onclick="comprarProducto('Drone S11 Mini Neo')">
+CONSULTAR POR WHATSAPP
+</button>
+
+<p class="stock">Última unidad disponible.</p>
+</div>
+
+</div>
 </section>
 
 <section id="contacto" class="contact">
-  <h2>¿Tenés alguna consulta?</h2>
-  <p>Estamos para ayudarte.</p>
-  <a class="btn" href="https://instagram.com/Neiro.tech.07" target="_blank">
-    SEGUINOS EN INSTAGRAM
-  </a>
+<h2>¿Tenés alguna consulta?</h2>
+<p>Estamos para ayudarte.</p>
+
+<a class="btn"
+href="https://instagram.com/Neiro.tech.07"
+target="_blank">
+SEGUINOS EN INSTAGRAM
+</a>
 </section>
 
 <footer>
-  © 2026 NEIRO TECH · Tecnología y accesorios
+© 2026 NEIRO TECH · Tecnología y accesorios
 </footer>
 
 <script>
+
+const whatsapp="5491132016072";
+
 function cambiarFoto(){
- const color=document.getElementById("color").value;
- const foto=document.getElementById("fotoProducto");
 
- if(color==="Negro"){
-  foto.src="https://raw.githubusercontent.com/Neiro-tech-07/Neiro-tech/main/Unbranded%20Headphones%20_%20New%20Ultrapods%20Max%20True%20Wireless%20Earbuds%20Bluetooth%205_3%20Transparent%20Case%20-%20Black%20_%20Color_%20Black%20_%20Size_%20Os.jfif";
- }else{
-  foto.src="https://raw.githubusercontent.com/Neiro-tech-07/Neiro-tech/main/%C3%B0___%C3%B0__%C2%B9%C3%B0__%C2%AE%C3%B0__%C2%B0%C3%B0__%C2%B8%C3%A2_%C2%A1%20ULTRA%20Aud%C3%83_fonos%20Ultrapods%20Pantalla%20Led%20Digital%20Wireless%205_3%20Blanco%20_%20Falabella%20Chile.jfif";
- }
+const color=document.getElementById("color").value;
+const foto=document.getElementById("fotoProducto");
+
+if(color==="Negro"){
+foto.src="https://raw.githubusercontent.com/Neiro-tech-07/Neiro-tech/main/Unbranded%20Headphones%20_%20New%20Ultrapods%20Max%20True%20Wireless%20Earbuds%20Bluetooth%205_3%20Transparent%20Case%20-%20Black%20_%20Color_%20Black%20_%20Size_%20Os.jfif";
+}else{
+foto.src="https://raw.githubusercontent.com/Neiro-tech-07/Neiro-tech/main/%C3%B0___%C3%B0__%C2%B9%C3%B0__%C2%AE%C3%B0__%C2%B0%C3%B0__%C2%B8%C3%A2_%C2%A1%20ULTRA%20Aud%C3%83_fonos%20Ultrapods%20Pantalla%20Led%20Digital%20Wireless%205_3%20Blanco%20_%20Falabella%20Chile.jfif";
 }
 
-function comprar(){
- const color=document.getElementById("color").value;
- const mensaje="Hola! Quiero consultar por los Ultrapods Max color "+color+". ¿Siguen disponibles?";
- window.open("https://wa.me/5491132016072?text="+encodeURIComponent(mensaje),"_blank");
 }
+
+function comprarUltrapods(){
+
+const color=document.getElementById("color").value;
+
+const mensaje="Hola! Quiero consultar por los Ultrapods Max color "+color+". ¿Siguen disponibles?";
+
+window.open("https://wa.me/"+whatsapp+"?text="+encodeURIComponent(mensaje),"_blank");
+
+}
+
+function comprarProducto(producto){
+
+const mensaje="Hola! Quiero consultar por el "+producto+". ¿Sigue disponible?";
+
+window.open("https://wa.me/"+whatsapp+"?text="+encodeURIComponent(mensaje),"_blank");
+
+}
+
 </script>
 
 </body>
 </html>
+
