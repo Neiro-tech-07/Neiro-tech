@@ -1,6 +1,7 @@
 
 
 
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -10,28 +11,52 @@
 
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#090909;color:white;font-family:Arial,sans-serif}
+
+body{
+margin:0;
+background:#090909;
+color:white;
+font-family:Arial,sans-serif
+}
 
 header{
-padding:22px 8%;display:flex;justify-content:space-between;
-align-items:center;border-bottom:1px solid #292929
+padding:22px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #292929
 }
+
 .logo{font-size:23px;font-weight:900;letter-spacing:3px}
 .logo span{color:#888}
-nav a{color:#ccc;text-decoration:none;margin-left:18px;font-size:14px}
+
+nav a{
+color:#ccc;
+text-decoration:none;
+margin-left:18px;
+font-size:14px
+}
 
 .hero{
 padding:85px 8%;
 background:linear-gradient(120deg,#171717,#080808)
 }
+
 .hero small{letter-spacing:4px;color:#aaa}
+
 h1{font-size:clamp(42px,8vw,75px);margin:20px 0}
+
 .hero p{color:#aaa;line-height:1.6;max-width:480px}
 
 .btn{
-display:inline-block;background:white;color:black;
-padding:15px 23px;border-radius:6px;
-text-decoration:none;font-weight:bold;margin-top:15px
+display:inline-block;
+background:white;
+color:black;
+padding:15px 23px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+margin-top:15px
 }
 
 section{padding:55px 8%}
@@ -40,48 +65,99 @@ h2{font-size:30px}
 .catalog{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-gap:22px;
+gap:22px
 }
 
 .product{
-background:#151515;border:1px solid #333;
-border-radius:15px;padding:20px;
-display:flex;flex-direction:column;
+background:#151515;
+border:1px solid #333;
+border-radius:15px;
+padding:20px;
+display:flex;
+flex-direction:column;
+min-width:0
 }
 
 .visual{
-height:240px;border-radius:12px;
+height:240px;
+border-radius:12px;
 background:radial-gradient(circle,#444,#171717 65%);
-display:flex;align-items:center;justify-content:center;
-flex-direction:column;overflow:hidden
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+overflow:hidden;
+margin-bottom:15px
 }
 
 .visual img{
-width:100%;height:100%;object-fit:contain
+width:100%;
+height:100%;
+object-fit:contain
 }
 
-.product-icon{font-size:90px}
-.tag{color:#aaa;font-size:12px;letter-spacing:3px}
-.product h3{font-size:25px;margin:12px 0}
-.description{color:#aaa;line-height:1.6;min-height:65px}
-.price{font-size:32px;font-weight:bold;margin:18px 0}
+.product-icon{font-size:85px}
+
+.tag{
+color:#aaa;
+font-size:12px;
+letter-spacing:3px
+}
+
+.product h3{font-size:23px;margin:12px 0}
+
+.description{
+color:#aaa;
+line-height:1.6;
+min-height:65px
+}
+
+.price{
+font-size:32px;
+font-weight:bold;
+margin:18px 0
+}
 
 button{
-width:100%;padding:15px;background:white;color:black;
-border:0;border-radius:6px;font-weight:bold;
-font-size:15px;cursor:pointer;margin-top:auto
+width:100%;
+padding:15px;
+background:white;
+color:black;
+border:0;
+border-radius:6px;
+font-weight:bold;
+font-size:14px;
+cursor:pointer;
+margin-top:auto
 }
-button:hover,.btn:hover{background:#ccc}
-.stock{font-size:12px;color:#aaa}
 
-.contact{background:#151515;text-align:center}
+button:hover,.btn:hover{background:#ccc}
+
+.stock{
+font-size:12px;
+color:#aaa;
+margin-bottom:0
+}
+
+.contact{
+background:#151515;
+text-align:center
+}
+
 .contact p{color:#aaa}
-footer{text-align:center;padding:25px;color:#777;border-top:1px solid #292929}
+
+footer{
+text-align:center;
+padding:25px;
+color:#777;
+border-top:1px solid #292929
+}
 
 @media(max-width:650px){
 .hero{padding:65px 7%}
 section{padding:40px 7%}
 nav a{margin-left:8px;font-size:12px}
+.catalog{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
 }
 </style>
 </head>
@@ -110,10 +186,9 @@ nav a{margin-left:8px;font-size:12px}
 
 <div class="catalog">
 
-<!-- ULTRAPODS -->
+<!-- ULTRAPODS MAX -->
 
 <div class="product">
-
 <div class="visual">
 <img id="fotoProducto"
 src="https://raw.githubusercontent.com/Neiro-tech-07/Neiro-tech/main/Unbranded%20Headphones%20_%20New%20Ultrapods%20Max%20True%20Wireless%20Earbuds%20Bluetooth%205_3%20Transparent%20Case%20-%20Black%20_%20Color_%20Black%20_%20Size_%20Os.jfif">
@@ -121,12 +196,9 @@ src="https://raw.githubusercontent.com/Neiro-tech-07/Neiro-tech/main/Unbranded%2
 
 <div class="tag">AUDIO INALÁMBRICO</div>
 <h3>Ultrapods Max</h3>
-
 <p class="description">
-Auriculares inalámbricos Bluetooth 5.3.
-Presentación en caja.
+Auriculares inalámbricos Bluetooth 5.3. Presentación en caja.
 </p>
-
 <div class="price">$10.000</div>
 
 <label for="color">Elegí tu color:</label>
@@ -136,61 +208,154 @@ style="width:100%;padding:13px;background:#090909;color:white;border:1px solid #
 <option value="Blanco">Blanco</option>
 </select>
 
-<button onclick="comprarUltrapods()">
-CONSULTAR POR WHATSAPP
-</button>
-
+<button onclick="comprarUltrapods()">CONSULTAR POR WHATSAPP</button>
 <p class="stock">Stock: 1 negro y 1 blanco.</p>
 </div>
 
 <!-- E99 PRO MAX -->
 
 <div class="product">
-
 <div class="visual">
-<img src="e99%20pro%20max.jpeg" alt="Drone E99 Pro Max" style="width:100%; height:180px; object-fit:contain; border-radius:12px;">
+<img src="e99%20pro%20max.jpeg" alt="Drone E99 Pro Max" style="width:100%;height:180px;object-fit:contain">
 <small>E99 PRO MAX</small>
 </div>
-
 <div class="tag">DRONES</div>
 <h3>Drone E99 Pro Max</h3>
-
 <p class="description">
 Dron plegable de diseño compacto con control remoto y cámara anunciada como 4K.
 </p>
-
 <div class="price">$59.900</div>
-
-<button onclick="comprarProducto('Drone E99 Pro Max')">
-CONSULTAR POR WHATSAPP
-</button>
-
+<button onclick="comprarProducto('Drone E99 Pro Max')">CONSULTAR POR WHATSAPP</button>
 <p class="stock">Última unidad disponible.</p>
 </div>
 
 <!-- S11 MINI NEO -->
 
 <div class="product">
-
 <div class="visual">
- <img src="s11%20mini%20neo.jpeg" alt="Drone S11 Mini Neo" style="width:100%; height:180px; object-fit:contain; border-radius:12px;">
+<img src="s11%20mini%20neo.jpeg" alt="Drone S11 Mini Neo" style="width:100%;height:180px;object-fit:contain">
 <small>S11 MINI NEO</small>
 </div>
-
 <div class="tag">DRONES</div>
 <h3>Drone S11 Mini Neo</h3>
-
 <p class="description">
 Mini dron blanco de diseño compacto con control remoto y cámaras anunciadas.
 </p>
-
 <div class="price">$54.900</div>
-
-<button onclick="comprarProducto('Drone S11 Mini Neo')">
-CONSULTAR POR WHATSAPP
-</button>
-
+<button onclick="comprarProducto('Drone S11 Mini Neo')">CONSULTAR POR WHATSAPP</button>
 <p class="stock">Última unidad disponible.</p>
+</div>
+
+<!-- JOYSTICK AFA -->
+
+<div class="product">
+<div class="visual">
+<img src="joystick-afa.webp" alt="Joystick PS4 edición AFA">
+</div>
+<div class="tag">GAMING</div>
+<h3>Joystick PS4 DualShock 4 AFA</h3>
+<p class="description">
+Joystick para PlayStation 4 con diseño inspirado en la selección argentina.
+</p>
+<div class="price">$40.000</div>
+<button onclick="comprarProducto('Joystick PS4 DualShock 4 AFA')">CONSULTAR POR WHATSAPP</button>
+<p class="stock">Stock: 5 unidades.</p>
+</div>
+
+<!-- AURICULARES M10 -->
+
+<div class="product">
+<div class="visual">
+<img src="auriculares-m10.webp" alt="Auriculares Bluetooth M10">
+</div>
+<div class="tag">AUDIO INALÁMBRICO</div>
+<h3>Auriculares M10</h3>
+<p class="description">
+Auriculares inalámbricos TWS con estuche de carga digital.
+</p>
+<div class="price">$12.000</div>
+<button onclick="comprarProducto('Auriculares M10')">CONSULTAR POR WHATSAPP</button>
+<p class="stock">Stock: 10 unidades.</p>
+</div>
+
+<!-- PARLANTE -->
+
+<div class="product">
+<div class="visual">
+<div class="product-icon">🔊</div>
+</div>
+<div class="tag">AUDIO</div>
+<h3>Parlante Bluetooth</h3>
+<p class="description">
+Parlante portátil Bluetooth para disfrutar de tu música.
+</p>
+<div class="price">$15.800</div>
+<button onclick="comprarProducto('Parlante Bluetooth')">CONSULTAR POR WHATSAPP</button>
+<p class="stock">Stock: 10 unidades.</p>
+</div>
+
+<!-- CABLE PS3 -->
+
+<div class="product">
+<div class="visual">
+<div class="product-icon">🔌</div>
+</div>
+<div class="tag">CABLES Y CONECTIVIDAD</div>
+<h3>Cable PS3 Data Transfer</h3>
+<p class="description">
+Cable de transferencia de datos y carga para PlayStation 3.
+</p>
+<div class="price">$8.400</div>
+<button onclick="comprarProducto('Cable PS3 Data Transfer')">CONSULTAR POR WHATSAPP</button>
+<p class="stock">Stock: 10 unidades.</p>
+</div>
+
+<!-- CARGADOR IPHONE LIGHTNING -->
+
+<div class="product">
+<div class="visual">
+<div class="product-icon">⚡</div>
+</div>
+<div class="tag">APPLE · CARGADORES</div>
+<h3>Cable USB-C a Lightning</h3>
+<p class="description">
+Cable de carga con conexión USB-C a Lightning para dispositivos compatibles.
+</p>
+<div class="price">$5.000</div>
+<button onclick="comprarProducto('Cable USB-C a Lightning')">CONSULTAR POR WHATSAPP</button>
+<p class="stock">Stock: 10 unidades.</p>
+</div>
+
+<!-- CABLE USB-C -->
+
+<div class="product">
+<div class="visual">
+<div class="product-icon">🔌</div>
+</div>
+<div class="tag">CABLES Y CONECTIVIDAD</div>
+<h3>Cable USB-C a USB-C</h3>
+<p class="description">
+Cable de conexión USB-C a USB-C para dispositivos compatibles.
+</p>
+<div class="price">$4.000</div>
+<button onclick="comprarProducto('Cable USB-C a USB-C')">CONSULTAR POR WHATSAPP</button>
+<p class="stock">Stock: 10 unidades.</p>
+</div>
+
+<!-- CABEZAL IPHONE -->
+
+<div class="product">
+<div class="visual">
+<div class="product-icon">🔋</div>
+</div>
+<div class="tag">APPLE · CARGADORES</div>
+<h3>Cabezal iPhone USB-C</h3>
+<p class="description">
+Adaptador de corriente con puerto USB-C.
+</p>
+<div class="price">$5.000</div>
+<button onclick="comprarProducto('Cabezal iPhone USB-C')">CONSULTAR POR WHATSAPP</button>
+<p class="stock">Stock: 10 unidades.</p>
 </div>
 
 </div>
@@ -250,4 +415,5 @@ window.open("https://wa.me/"+whatsapp+"?text="+encodeURIComponent(mensaje),"_bla
 
 </body>
 </html>
+
 
